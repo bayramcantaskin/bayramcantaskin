@@ -1,6 +1,6 @@
 # Merhaba, ben Bayram Can Taşkın 👋
 
-Mersin'de yaşayan bir IT yöneticisiyim. Windows Server, ağ yönetimi ve güvenlik üzerine çalışıyor;
+Mersin'de yaşıyor, bilgi teknolojileri alanında çalışıyorum. Windows Server, ağ yönetimi ve güvenlik üzerine çalışıyor;
 öğrendiklerimi rehberlere ve küçük araçlara dönüştürüyorum.
 
 - 🌐 **Web sitesi:** [bayramcantaskin.com](https://www.bayramcantaskin.com): Windows, Linux, ağ ve sunucu yönetimi rehberleri
@@ -26,4 +26,4 @@ Kataloğu'ndan imzası doğrulanmış toplu yama ve HTML/CSV raporlar.
 | [Telefon-Rehberi](https://github.com/bayramcantaskin/Telefon-Rehberi) | Access veritabanlı telefon rehberi (C#) |
 | [ResimliKayit](https://github.com/bayramcantaskin/ResimliKayit) | Fotoğraflı kayıt uygulaması (C#) |
 
-**Kullandıklarım:** PowerShell · C# · Python · JavaScript · Windows Server · IIS · Active Directory · Linux
+**Kullandıklarım:** PowerShell · C# · Python · JavaScript · Windows Server · IIS · Linux
