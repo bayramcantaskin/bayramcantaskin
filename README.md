@@ -1,7 +1,7 @@
 # Merhaba, ben Bayram Can Taşkın 👋
 
-Mersin'de yaşıyor, bilgi teknolojileri alanında çalışıyorum. Windows Server, ağ yönetimi ve güvenlik üzerine çalışıyor;
-öğrendiklerimi rehberlere ve küçük araçlara dönüştürüyorum.
+Mersin'de yaşıyorum ve bilgi teknolojileri alanında çalışıyorum. Windows Server, ağ yönetimi ve güvenlik
+üzerine öğrendiklerimi rehberlere ve küçük araçlara dönüştürüyorum.
 
 - 🌐 **Web sitesi:** [bayramcantaskin.com](https://www.bayramcantaskin.com): Windows, Linux, ağ ve sunucu yönetimi rehberleri
 - 📺 **YouTube:** [kanalım](https://www.youtube.com/channel/UCXThG5E8N7uFaCY1UvNdXAg)
