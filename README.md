@@ -21,6 +21,7 @@ Kataloğu'ndan imzası doğrulanmış toplu yama ve HTML/CSV raporlar.
 
 | Proje | Açıklama |
 | --- | --- |
+| [hava_deprem](https://github.com/bayramcantaskin/hava_deprem) | 81 il için hava, deprem, namaz vakitleri ve piyasalar: Raspberry Pi bilgi paneli ([canlı](https://havadurumu.bayramcantaskin.com)) |
 | [finans-paneli-pro](https://github.com/bayramcantaskin/finans-paneli-pro) | Döviz, kripto ve BIST verileri için grafik ve fiyat alarmlı web paneli |
 | [QR-Kodu](https://github.com/bayramcantaskin/QR-Kodu) | QR kod oluşturucu (C#, Windows Forms) |
 | [Telefon-Rehberi](https://github.com/bayramcantaskin/Telefon-Rehberi) | Access veritabanlı telefon rehberi (C#) |
